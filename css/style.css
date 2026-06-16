@@ -1,0 +1,170 @@
+html {
+  box-sizing: border-box;
+}
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+body {
+    margin: 0 auto;
+    font-family: 'TT Lakes', Arial, sans-serif;
+}
+
+.sidebar {
+    position: fixed;
+    width: 320px;
+    height: 1024px;
+    box-shadow: 16px 0px 52px 0px rgba(14, 24, 80, 0.2), 
+    -2px 0px 4px 0px rgba(69, 79, 126, 0.02);
+    
+
+}
+
+.sidebar__header {
+    display: flex;
+    justify-content: space-between;
+    margin: 23px 24px;
+}
+
+.sidebar__burger-logo {
+
+    display: flex;
+    gap: 16px;
+}
+
+.sidebar__main {
+    width: 222px;
+    height: 876px;
+    margin-top: 46px;
+}
+
+.sidebar__navigation,
+.sidebar__icon--contacts,
+.sidebar__contacts {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar__navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding-left: 24px;
+    
+}
+
+.sidebar__link{
+    text-decoration: none;
+    color: rgba(27, 28, 33, 1);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: -0.2px;
+    transition: 0.4s ease;
+}
+.sidebar__link:hover {
+    opacity: 0.5;
+
+}
+
+.sidebar__link--active {
+    position: relative; 
+    color: rgba(126, 126, 130, 1);
+    
+
+}
+
+.sidebar__link--active::before {
+    content: '';
+    width: 4px;
+    height: 32px;
+    position: absolute;
+    border-radius: 0 10px 10px 0;
+    left: -24px;
+    top: -4px;
+    background-color: rgba(65, 246, 215, 1);
+}
+
+
+.sidebar__contact-lang {
+    margin-top: 268px;
+    padding-left: 24px;
+}
+
+.sidebar__text-mail {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: -0.2px;
+
+}
+.sidebar__text-number {
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: -0.6px;
+}
+
+.sidebar__contacts {
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar__language {
+    margin-top: 40px;
+}
+
+.sidebar__lang-btn {
+    background: none;
+    border: none;
+    padding: 0;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: -0.2px;
+    transition: 0.4s ease;
+}
+
+.sidebar__lang-btn:hover {
+    opacity: 0.5;
+}
+
+.sidebar__lang-btn--active {
+    color:rgba(126, 126, 130, 1);
+;
+}
+
+.icon {
+    display: block;
+    width: 40px;
+    height: 40px;
+}
+
+.icon--burger {
+    background-image: url("../img/header/burger.svg");
+}
+
+.icon--search {
+    background-image: url("../img/header/search.svg");
+}
+.icon--phone {
+    background-image: url("../img/header/call.svg");
+}
+.icon--chat {
+    background-image: url("../img/header/chat.svg");
+}
+.icon--profile {
+    background-image: url("../img/header/profile.svg");
+}
+
+.sidebar__icon--contacts {
+    display: flex;
+    gap: 16px;
+}
+
